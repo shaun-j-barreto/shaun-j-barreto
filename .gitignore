@@ -1,0 +1,13 @@
+# Local OpenCode provider config — never commit
+opencode.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node tooling
+node_modules/
+dist/

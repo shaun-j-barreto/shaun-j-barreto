@@ -1,0 +1,60 @@
+<svg width="850" height="264" viewBox="0 0 850 264" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00FF41" fill-opacity="0.035" />
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace; }
+    .lbl { font-size: 9.5px; letter-spacing: 2.4px; fill: #4A7A5B; }
+    .val { font-size: 31px; font-weight: 700; fill: #00FF41; }
+    .bar { font-size: 10.5px; fill: #C9E5D2; }
+    .pct { font-size: 9.5px; fill: #4A7A5B; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+  </style>
+  <rect x="1" y="1" width="848" height="262" rx="10" fill="#060A08" stroke="#1E3A2A" stroke-width="1.2" />
+  <rect x="1" y="1" width="848" height="262" rx="10" fill="url(#scanlines)" />
+  <path d="M1 20V1H20 M830 1H849V20 M849 244V263H830 M20 263H1V244" stroke="#00FF41" stroke-width="1.3" stroke-opacity="0.55" />
+  <circle cx="38" cy="30" r="3.5" fill="#00FF41" class="pulse" />
+  <text x="50" y="34" font-size="10.5" letter-spacing="2.6" fill="#4ADE80">TELEMETRY // LIVE SNAPSHOT</text>
+  <text x="812" y="34" font-size="9" letter-spacing="1.6" text-anchor="end" fill="#4A7A5B">UPD 02 DEC 2026</text>
+  <line x1="36" y1="48" x2="814" y2="48" stroke="#1E3A2A" stroke-dasharray="3 5" />
+
+  <text x="36" y="92" class="val">13</text>
+  <text x="36" y="108" class="lbl">PUBLIC_REPOS</text>
+  <text x="36" y="140" class="val">11</text>
+  <text x="36" y="156" class="lbl">FOLLOWERS</text>
+  <text x="36" y="188" class="val">77</text>
+  <text x="36" y="204" class="lbl">CONTRIBUTIONS</text>
+
+  <line x1="190" y1="62" x2="190" y2="212" stroke="#12261A" />
+  <text x="220" y="76" font-size="10" letter-spacing="2.4" fill="#4A7A5B">LANGUAGE_SIGNATURE // RECENT BUILDS</text>
+
+  <text x="220" y="102" class="bar">TypeScript</text>
+  <rect x="326" y="94" width="420" height="7" rx="3.5" fill="#12261A" />
+  <rect x="326" y="94" width="298" height="7" rx="3.5" fill="#00FF41" />
+  <text x="812" y="102" class="pct" text-anchor="end">71%</text>
+  <text x="220" y="124" class="bar">CSS</text>
+  <rect x="326" y="116" width="420" height="7" rx="3.5" fill="#12261A" />
+  <rect x="326" y="116" width="59" height="7" rx="3.5" fill="#2BB65D" />
+  <text x="812" y="124" class="pct" text-anchor="end">14%</text>
+  <text x="220" y="146" class="bar">HTML</text>
+  <rect x="326" y="138" width="420" height="7" rx="3.5" fill="#12261A" />
+  <rect x="326" y="138" width="42" height="7" rx="3.5" fill="#26A641" />
+  <text x="812" y="146" class="pct" text-anchor="end">10%</text>
+  <text x="220" y="168" class="bar">JavaScript</text>
+  <rect x="326" y="160" width="420" height="7" rx="3.5" fill="#12261A" />
+  <rect x="326" y="160" width="21" height="7" rx="3.5" fill="#1F8A4C" />
+  <text x="812" y="168" class="pct" text-anchor="end">5%</text>
+
+  <line x1="36" y1="224" x2="814" y2="224" stroke="#1E3A2A" stroke-dasharray="3 5" />
+  <text x="36" y="243" font-size="10" fill="#6EE7B7" fill-opacity="0.85">shaun@mainframe:~$ ./telemetry --refresh</text>
+  <rect x="290" y="233" width="7" height="12" fill="#00FF41" class="blink" />
+</svg>

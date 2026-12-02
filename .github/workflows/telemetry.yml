@@ -1,0 +1,50 @@
+name: Refresh Telemetry
+
+on:
+  schedule:
+    # 03:00 UTC / 08:30 IST — after the snake refresh at 00:00 UTC
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate-telemetry.mjs"
+      - ".github/workflows/telemetry.yml"
+
+concurrency:
+  group: telemetry
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate telemetry cards
+        run: node scripts/generate-telemetry.mjs
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit refreshed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg assets/streak.svg
+          if git diff --staged --quiet; then
+            echo "Telemetry unchanged"
+          else
+            git commit -m "chore: refresh telemetry snapshot"
+            git push
+          fi

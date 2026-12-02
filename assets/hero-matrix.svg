@@ -92,7 +92,7 @@
   <text x="425" y="106" text-anchor="middle" class="mono" font-size="38" font-weight="700" fill="#E8FFF0" letter-spacing="6" filter="url(#glow)">SHAUN BARRETO</text>
 
   
-  <text x="425" y="136" text-anchor="middle" class="mono" font-size="12.5" fill="#00FF41" letter-spacing="1.2">FULL-STACK ENGINEER (2+ YRS)  |  NEXT.JS · TYPESCRIPT · POSTGRESQL · AWS</text>
+  <text x="425" y="136" text-anchor="middle" class="mono" font-size="12.5" fill="#00FF41" letter-spacing="1.2">FULL-STACK ENGINEER  |  NEXT.JS · TYPESCRIPT · POSTGRESQL · AWS</text>
 
   
   <text x="235" y="167" class="mono" font-size="12" fill="#6EE7B7" fill-opacity="0.85">shaun@mainframe:~$ ./init --build-scalable-systems</text>

@@ -47,7 +47,7 @@
   <line x1="242" y1="84" x2="812" y2="84" stroke="#1E3A2A" stroke-width="1" stroke-dasharray="4 4" />
 
   <text x="242" y="108" class="mono key">ROLE</text>
-  <text x="355" y="108" class="mono val">Full-Stack Engineer (2+ Years Experience)</text>
+  <text x="355" y="108" class="mono val">Full-Stack Engineer</text>
 
   <text x="242" y="131" class="mono key">CORE</text>
   <text x="355" y="131" class="mono val">TypeScript · React.js · Next.js · Node.js · Express</text>
@@ -56,7 +56,7 @@
   <text x="355" y="154" class="mono val">PostgreSQL · Prisma ORM · MongoDB · REST / WebSockets</text>
 
   <text x="242" y="177" class="mono key">CLOUD</text>
-  <text x="355" y="177" class="mono val">AWS (EC2, S3, RDS, Amplify) · Docker · CI/CD</text>
+  <text x="355" y="177" class="mono val">AWS (S3, EC2) · Docker · Vercel · CI/CD</text>
 
   <text x="242" y="200" class="mono key">WORKFLOW</text>
   <text x="355" y="200" class="mono val">Ubuntu Linux · VS Code · Agentic CLI Tooling</text>
