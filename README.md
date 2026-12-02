@@ -3,7 +3,14 @@
 <!-- HERO BANNER -->
 <img src="./assets/hero-matrix.svg" width="100%" alt="Shaun Barreto — Full-Stack Engineer" />
 
-<br/><br/>
+<br/>
+
+<!-- TERMINAL DIAGNOSTICS CARD -->
+<img src="./assets/terminal-sys.svg" width="100%" alt="System Diagnostics" />
+
+</div>
+
+<br/>
 
 <!-- NAVIGATION ENDPOINTS -->
 <p align="center">
@@ -17,14 +24,6 @@
     <img src="https://img.shields.io/badge/REPOSITORIES-0A0F0D?style=for-the-badge&logo=github&logoColor=00FF41" alt="Repositories" />
   </a>
 </p>
-
-<br/>
-
-<!-- TERMINAL DIAGNOSTICS CARD -->
-<img src="./assets/terminal-sys.svg" width="100%" alt="System Diagnostics" />
-
-</div>
-
 <br/>
 
 ### `01 // FEATURED_SYSTEMS`
@@ -62,7 +61,7 @@
 
 ### `02 // TECH_MATRIX`
 
-<div align="center">
+<div align="start">
 
 <!-- Languages & Core -->
 <img src="https://img.shields.io/badge/TypeScript-0A0F0D?style=flat-square&logo=typescript&logoColor=00FF41" />
@@ -101,23 +100,21 @@
 
 <div align="center">
 
-<!-- Matrix Oscilloscope Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shaun-j-barreto&bg_color=060A08&color=4ADE80&line=00FF41&point=E8FFF0&area=true&area_color=0E3B1E&hide_border=false&border_color=1E3A2A&custom_title=COMMIT_SIGNAL_MONITOR" width="100%" alt="Commit Activity Graph" />
+<!-- Matrix Streak & Activity Monitor (Reliable demolab instance) -->
+<img src="https://streak-stats.demolab.com?user=shaun-j-barreto&theme=dark&background=0D1117&border=1E3A2A&stroke=1E3A2A&ring=00FF41&fire=00FF41&currStreakNum=00FF41&currStreakLabel=00FF41&dates=8B949E" width="100%" alt="Matrix Streak Stats" />
 
 <br/><br/>
 
-<!-- Compact Core Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=shaun-j-barreto&show_icons=true&bg_color=060A08&border_color=1E3A2A&title_color=00FF41&icon_color=00FF41&text_color=C9E5D2&count_private=true" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaun-j-barreto&layout=compact&bg_color=060A08&border_color=1E3A2A&title_color=00FF41&text_color=C9E5D2" height="165" alt="Top Languages" />
+<!-- Core Stats & Top Languages (Fixed: Removed broken count_private parameter) -->
+<img src="https://github-readme-stats.vercel.app/api?username=shaun-j-barreto&show_icons=true&bg_color=0D1117&border_color=1E3A2A&title_color=00FF41&icon_color=00FF41&text_color=F0F6FC" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaun-j-barreto&layout=compact&bg_color=0D1117&border_color=1E3A2A&title_color=00FF41&text_color=F0F6FC" height="165" alt="Top Languages" />
 
 <br/><br/>
 
-<!-- Animated Contribution Snake (Requires running snake.yml Action once) -->
-<img src="https://raw.githubusercontent.com/shaun-j-barreto/shaun-j-barreto/output/matrix-snake.svg" width="100%" alt="Contribution Snake" />
+<!-- Contribution Snake (Dark grey background, neon green snake) -->
+<img src="https://raw.githubusercontent.com/shaun-j-barreto/shaun-j-barreto/output/matrix-snake.svg" width="100%" alt="Contribution Matrix Snake" />
 
-</div>
-
----
+## </div>
 
 <div align="center">
   <sub><code>[ END OF TRANSMISSION // ASK ME ABOUT FULL-STACK ARCHITECTURE & AGENTIC WORKFLOWS ]</code></sub>
