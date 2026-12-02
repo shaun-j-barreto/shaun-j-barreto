@@ -1,0 +1,100 @@
+<svg width="850" height="215" viewBox="0 0 850 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00FF41" fill-opacity="0.04" />
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="fadeMask" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060A08" stop-opacity="0.95" />
+      <stop offset="25%" stop-color="#060A08" stop-opacity="0" />
+      <stop offset="75%" stop-color="#060A08" stop-opacity="0" />
+      <stop offset="100%" stop-color="#060A08" stop-opacity="0.95" />
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="848" height="213" rx="10" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .rain {
+      font-family: Consolas, monospace;
+      font-size: 13px;
+      fill: #00FF41;
+      writing-mode: tb;
+      letter-spacing: 3px;
+      opacity: 0.22;
+    }
+    .r1 { animation: fall 7s linear infinite; animation-delay: -1s; }
+    .r2 { animation: fall 5.5s linear infinite; animation-delay: -3.2s; opacity: 0.14; }
+    .r3 { animation: fall 8.5s linear infinite; animation-delay: -5s; opacity: 0.18; }
+    .r4 { animation: fall 6.2s linear infinite; animation-delay: -2.4s; opacity: 0.26; }
+    .r5 { animation: fall 9s linear infinite; animation-delay: -6.1s; opacity: 0.12; }
+    .blink { animation: cursor 1.05s steps(1) infinite; }
+    .pulse { animation: led 2.4s ease-in-out infinite; }
+
+    @keyframes fall {
+      0% { transform: translateY(-230px); }
+      100% { transform: translateY(230px); }
+    }
+    @keyframes cursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes led {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="848" height="213" rx="10" fill="#060A08" stroke="#1E3A2A" stroke-width="1.2" />
+
+  
+  <g clip-path="url(#frameClip)">
+    <text x="30" y="0" class="rain r1">011010010111001110010101</text>
+    <text x="72" y="0" class="rain r2">101001101011001010011010</text>
+    <text x="118" y="0" class="rain r3">010110010101110100101101</text>
+    <text x="165" y="0" class="rain r4">110010101101001101010011</text>
+    <text x="215" y="0" class="rain r5">001101011010010110101100</text>
+    <text x="275" y="0" class="rain r2">101100101011010010110101</text>
+    <text x="345" y="0" class="rain r1">010011010110100101011010</text>
+    <text x="425" y="0" class="rain r5">110100101101010011010010</text>
+    <text x="505" y="0" class="rain r3">011010110010101101001101</text>
+    <text x="575" y="0" class="rain r2">100101101010011010110010</text>
+    <text x="640" y="0" class="rain r4">010110100101101011001010</text>
+    <text x="695" y="0" class="rain r1">101001101101001010110100</text>
+    <text x="748" y="0" class="rain r3">011010010101101001101011</text>
+    <text x="795" y="0" class="rain r4">110101001011010100110101</text>
+    <text x="828" y="0" class="rain r2">001011010101101001011001</text>
+
+    
+    <rect x="1" y="1" width="848" height="213" fill="url(#fadeMask)" />
+    <rect x="1" y="1" width="848" height="213" fill="url(#scanlines)" />
+  </g>
+
+  
+  <rect x="105" y="28" width="640" height="159" rx="8" fill="#060A08" fill-opacity="0.88" stroke="#1E3A2A" stroke-width="1" />
+  
+  <path d="M105 44 V28 H121 M729 28 H745 V44 M745 171 V187 H729 M121 187 H105 V171" stroke="#00FF41" stroke-width="1.5" fill="none" />
+
+  
+  <circle cx="290" cy="52" r="3.5" fill="#00FF41" class="pulse" />
+  <text x="302" y="56" class="mono" font-size="11" fill="#4ADE80" letter-spacing="2">SYSTEM ONLINE // NODE: SHAUN-J-BARRETO</text>
+
+  
+  <text x="425" y="106" text-anchor="middle" class="mono" font-size="38" font-weight="700" fill="#E8FFF0" letter-spacing="6" filter="url(#glow)">SHAUN BARRETO</text>
+
+  
+  <text x="425" y="136" text-anchor="middle" class="mono" font-size="12.5" fill="#00FF41" letter-spacing="1.2">FULL-STACK ENGINEER (2+ YRS)  |  NEXT.JS · TYPESCRIPT · POSTGRESQL · AWS</text>
+
+  
+  <text x="235" y="167" class="mono" font-size="12" fill="#6EE7B7" fill-opacity="0.85">shaun@mainframe:~$ ./init --build-scalable-systems</text>
+  <rect x="602" y="156" width="8" height="13" fill="#00FF41" class="blink" />
+</svg>
