@@ -1,0 +1,16 @@
+<svg width="850" height="36" viewBox="0 0 850 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,monospace; }
+    .lbl { font-size: 9.5px; letter-spacing: 2.6px; fill: #4A7A5B; }
+    .body { font-size: 10.5px; fill: #C9E5D2; }
+    .chip { font-size: 9.5px; fill: #C9E5D2; }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+  <rect width="850" height="36" fill="#060A08" />
+  <line x1="0.5" y1="0" x2="0.5" y2="36" stroke="#1E3A2A" />
+  <line x1="849.5" y1="0" x2="849.5" y2="36" stroke="#1E3A2A" />
+  <line x1="0" y1="0.5" x2="850" y2="0.5" stroke="#1E3A2A" />
+  <text x="36" y="23" class="mono" font-size="9" letter-spacing="0.6" fill="#4A7A5B">sooper-restaurant.vercel.app</text>
+  <text x="814" y="23" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.6" fill="#00FF41">OPEN_LIVE_SITE ↗</text>
+</svg>

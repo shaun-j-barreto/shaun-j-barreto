@@ -173,15 +173,6 @@ async function collectLanguages(repos) {
 
 function shell(inner, height) {
   return `<svg width="850" height="${height}" viewBox="0 0 850 ${height}" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="${C.green}" fill-opacity="0.035" />
-    </pattern>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.6" result="blur" />
-      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
-  </defs>
   <style>
     text { font-family: ${MONO}; }
     .lbl { font-size: 9.5px; letter-spacing: 2.4px; fill: ${C.greenDim}; }
@@ -193,9 +184,10 @@ function shell(inner, height) {
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
   </style>
-  <rect x="1" y="1" width="848" height="${height - 2}" rx="10" fill="${C.bg}" stroke="${C.border}" stroke-width="1.2" />
-  <rect x="1" y="1" width="848" height="${height - 2}" rx="10" fill="url(#scanlines)" />
-  <path d="M1 20V1H20 M830 1H849V20 M849 ${height - 20}V${height - 1}H830 M20 ${height - 1}H1V${height - 20}" stroke="${C.green}" stroke-width="1.3" stroke-opacity="0.55" />
+  <rect width="850" height="${height}" fill="${C.bg}" />
+  <line x1="0" y1="0.5" x2="850" y2="0.5" stroke="${C.border}" />
+  <line x1="0.5" y1="0" x2="0.5" y2="${height}" stroke="${C.border}" />
+  <line x1="849.5" y1="0" x2="849.5" y2="${height}" stroke="${C.border}" />
 ${inner}
 </svg>
 `;
@@ -208,8 +200,8 @@ function telemetryCard({ repos, followers, contributions, languages }) {
       const width = Math.max(4, Math.round((language.pct / 100) * 420));
       return `
   <text x="220" y="${baseline}" class="bar">${esc(language.name)}</text>
-  <rect x="326" y="${baseline - 8}" width="420" height="7" rx="3.5" fill="${C.grid}" />
-  <rect x="326" y="${baseline - 8}" width="${width}" height="7" rx="3.5" fill="${BAR_COLORS[index]}" />
+  <rect x="326" y="${baseline - 8}" width="420" height="7" fill="${C.grid}" />
+  <rect x="326" y="${baseline - 8}" width="${width}" height="7" fill="${BAR_COLORS[index]}" />
   <text x="812" y="${baseline}" class="pct" text-anchor="end">${language.pct}%</text>`;
     })
     .join("");
