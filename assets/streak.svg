@@ -28,7 +28,7 @@
   <text x="425" y="94" font-size="34" font-weight="700" fill="#00FF41" text-anchor="middle">5</text>
   <text x="425" y="114" font-size="9.5" letter-spacing="2.2" fill="#C9E5D2" text-anchor="middle">LONGEST_STREAK</text>
   <text x="425" y="130" font-size="8.5" letter-spacing="1.6" fill="#4A7A5B" text-anchor="middle">DAYS / 12M</text>
-  <text x="680" y="94" font-size="34" font-weight="700" fill="#00FF41" text-anchor="middle">78</text>
+  <text x="680" y="94" font-size="34" font-weight="700" fill="#00FF41" text-anchor="middle">79</text>
   <text x="680" y="114" font-size="9.5" letter-spacing="2.2" fill="#C9E5D2" text-anchor="middle">CONTRIBUTIONS</text>
   <text x="680" y="130" font-size="8.5" letter-spacing="1.6" fill="#4A7A5B" text-anchor="middle">LAST 12 MONTHS</text>
 </svg>

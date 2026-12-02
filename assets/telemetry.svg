@@ -23,7 +23,7 @@
   <text x="36" y="108" class="lbl">PUBLIC_REPOS</text>
   <text x="36" y="140" class="val">11</text>
   <text x="36" y="156" class="lbl">FOLLOWERS</text>
-  <text x="36" y="188" class="val">78</text>
+  <text x="36" y="188" class="val">79</text>
   <text x="36" y="204" class="lbl">CONTRIBUTIONS</text>
 
   <line x1="190" y1="62" x2="190" y2="212" stroke="#12261A" />
