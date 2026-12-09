@@ -16,14 +16,14 @@
   <line x1="849.5" y1="0" x2="849.5" y2="264" stroke="#1E3A2A" />
   <circle cx="38" cy="30" r="3.5" fill="#00FF41" class="pulse" />
   <text x="50" y="34" font-size="10.5" letter-spacing="2.6" fill="#4ADE80">TELEMETRY // LIVE SNAPSHOT</text>
-  <text x="812" y="34" font-size="9" letter-spacing="1.6" text-anchor="end" fill="#4A7A5B">UPD 08 DEC 2026</text>
+  <text x="812" y="34" font-size="9" letter-spacing="1.6" text-anchor="end" fill="#4A7A5B">UPD 09 DEC 2026</text>
   <line x1="36" y1="48" x2="814" y2="48" stroke="#1E3A2A" stroke-dasharray="3 5" />
 
   <text x="36" y="92" class="val">13</text>
   <text x="36" y="108" class="lbl">PUBLIC_REPOS</text>
   <text x="36" y="140" class="val">11</text>
   <text x="36" y="156" class="lbl">FOLLOWERS</text>
-  <text x="36" y="188" class="val">83</text>
+  <text x="36" y="188" class="val">108</text>
   <text x="36" y="204" class="lbl">CONTRIBUTIONS</text>
 
   <line x1="190" y1="62" x2="190" y2="212" stroke="#12261A" />
@@ -31,20 +31,24 @@
 
   <text x="220" y="102" class="bar">TypeScript</text>
   <rect x="326" y="94" width="420" height="7" fill="#12261A" />
-  <rect x="326" y="94" width="311" height="7" fill="#00FF41" />
-  <text x="812" y="102" class="pct" text-anchor="end">74%</text>
+  <rect x="326" y="94" width="361" height="7" fill="#00FF41" />
+  <text x="812" y="102" class="pct" text-anchor="end">86%</text>
   <text x="220" y="124" class="bar">CSS</text>
   <rect x="326" y="116" width="420" height="7" fill="#12261A" />
-  <rect x="326" y="116" width="46" height="7" fill="#2BB65D" />
-  <text x="812" y="124" class="pct" text-anchor="end">11%</text>
+  <rect x="326" y="116" width="25" height="7" fill="#2BB65D" />
+  <text x="812" y="124" class="pct" text-anchor="end">6%</text>
   <text x="220" y="146" class="bar">JavaScript</text>
   <rect x="326" y="138" width="420" height="7" fill="#12261A" />
-  <rect x="326" y="138" width="34" height="7" fill="#26A641" />
-  <text x="812" y="146" class="pct" text-anchor="end">8%</text>
+  <rect x="326" y="138" width="17" height="7" fill="#26A641" />
+  <text x="812" y="146" class="pct" text-anchor="end">4%</text>
   <text x="220" y="168" class="bar">HTML</text>
   <rect x="326" y="160" width="420" height="7" fill="#12261A" />
-  <rect x="326" y="160" width="29" height="7" fill="#1F8A4C" />
-  <text x="812" y="168" class="pct" text-anchor="end">7%</text>
+  <rect x="326" y="160" width="17" height="7" fill="#1F8A4C" />
+  <text x="812" y="168" class="pct" text-anchor="end">4%</text>
+  <text x="220" y="190" class="bar">Dockerfile</text>
+  <rect x="326" y="182" width="420" height="7" fill="#12261A" />
+  <rect x="326" y="182" width="4" height="7" fill="#165C34" />
+  <text x="812" y="190" class="pct" text-anchor="end">0%</text>
 
   <line x1="36" y1="224" x2="814" y2="224" stroke="#1E3A2A" stroke-dasharray="3 5" />
   <text x="36" y="243" font-size="10" fill="#6EE7B7" fill-opacity="0.85">shaun@mainframe:~$ ./telemetry --refresh</text>
